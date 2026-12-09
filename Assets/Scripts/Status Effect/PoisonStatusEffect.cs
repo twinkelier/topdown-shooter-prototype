@@ -27,6 +27,6 @@ public class PoisonStatusEffect : StatusEffect
     {
         IHealth _health = enemy.gameObject.GetComponent<IHealth>();
         _health.TakeDamage(damageOverTime);
-        Debug.Log($"<color=green>{damageOverTime} POISON DAMAGE</color>");
+        Debug.Log($"<color=green>{damageOverTime} POISON DAMAGE from {this.ID}</color>");
     }
 }

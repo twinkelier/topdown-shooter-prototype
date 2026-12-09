@@ -23,7 +23,7 @@ public class PlayerBullet : MonoBehaviour
 
             foreach (var effect in onHitStatusEffects)
             {
-                collision.GetComponent<NEWStatusEffectManager>().AddEffect(effect);
+                collision.GetComponent<NEWStatusEffectManager>().AddEffect(Instantiate(effect));
             }
         }
     }

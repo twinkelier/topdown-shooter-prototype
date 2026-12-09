@@ -19,6 +19,8 @@ public class NEWStatusEffectManager : MonoBehaviour
 
     public void AddEffect(StatusEffect effect)
     {
+        if (statusEffects.Find(x => x.EffectCode == effect.EffectCode) && effect.Stackable == false) return; // finds a status effect where the effectcode is the same as the effect.EffectCode
+        //if (statusEffects.Find(x => x.GetType() == effect.GetType()) && effect.Stackable == false) return; // finds a status effect where the effectcode is the same as the effect.EffectCode
         statusEffects.Add(effect);
         effect.EntryEffect?.Invoke(enemy);
     }
@@ -49,7 +51,6 @@ public class NEWStatusEffectManager : MonoBehaviour
         foreach (var effect in statusEffects.ToList())
         {
             if (effect.CanExpire == false) continue;
-            print(Time.timeSinceLevelLoad);
             if (Time.timeSinceLevelLoad >= effect.CurrentTime)
             {
                 effect.ExitEffect?.Invoke(enemy);

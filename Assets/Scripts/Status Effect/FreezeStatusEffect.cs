@@ -21,7 +21,7 @@ public class FreezeStatusEffect : StatusEffect
         storedSpeed = enemy.MoveSpeed;
         enemy.MoveSpeed = 0;
         CurrentTime = Time.timeSinceLevelLoad + Duration;
-        Debug.Log($"time: {Time.timeSinceLevelLoad}, current time: {CurrentTime}");
+        //Debug.Log($"time: {Time.timeSinceLevelLoad}, current time: {CurrentTime}");
     }
 
     private void UnFreeze(Enemy enemy)
