@@ -5,7 +5,7 @@ using UnityEngine;
 public class PlayerBullet : MonoBehaviour
 {
     [SerializeField] private GameObject hitParticle;
-    [SerializeField] private List<StatusEffect> onHitStatusEffects;
+    [SerializeField] private List<StatusEffectSO> onHitStatusEffects;
     private PlayerController playerController;
 
     private void Start()
@@ -23,7 +23,8 @@ public class PlayerBullet : MonoBehaviour
 
             foreach (var effect in onHitStatusEffects)
             {
-                collision.GetComponent<NEWStatusEffectManager>().AddEffect(Instantiate(effect));
+                //collision.GetComponent<NEWStatusEffectManager>().AddEffect(Instantiate(effect));
+                collision.GetComponent<StatusEffectManager>().AddStatusEffect(Instantiate(effect));
             }
         }
     }
