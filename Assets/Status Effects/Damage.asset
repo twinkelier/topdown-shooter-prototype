@@ -12,4 +12,4 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1891787d10bb9ef46b6409a121f25839, type: 3}
   m_Name: Damage
   m_EditorClassIdentifier: 
-  <Damage>k__BackingField: 2147483647
+  <Damage>k__BackingField: 50

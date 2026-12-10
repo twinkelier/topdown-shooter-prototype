@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2db076e8a352a1945a1f91ad37dd5754, type: 3}
   m_Name: OnHitDamage
   m_EditorClassIdentifier: 
-  <Duration>k__BackingField: 0
+  <Duration>k__BackingField: 5
   <isStackable>k__BackingField: 0
   onHitEffect:
   - {fileID: 11400000, guid: d1889e386d591774b804ac563b0b8608, type: 2}
-  onTickEffect: []
-  <TickInterval>k__BackingField: 0
+  onTickEffect:
+  - {fileID: 11400000, guid: d1889e386d591774b804ac563b0b8608, type: 2}
+  <TickInterval>k__BackingField: 1
   onExitEffect: []
