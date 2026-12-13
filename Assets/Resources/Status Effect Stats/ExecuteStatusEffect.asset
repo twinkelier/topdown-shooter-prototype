@@ -9,11 +9,8 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 81a973cd714814d46bb440c5fba8d7ab, type: 3}
-  m_Name: DeadlyPoison
+  m_Script: {fileID: 11500000, guid: aee2c15e5a9425d439b842b23f69c3e0, type: 3}
+  m_Name: ExecuteStatusEffect
   m_EditorClassIdentifier: 
-  <EffectCode>k__BackingField: 1
-  <CanExpire>k__BackingField: 0
   <Duration>k__BackingField: 3
-  <TickInterval>k__BackingField: 0.01
-  damageOverTime: 10
+  <HealthToExecute>k__BackingField: 100
