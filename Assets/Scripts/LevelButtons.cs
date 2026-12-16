@@ -27,41 +27,6 @@ public class LevelButtons : MonoBehaviour
         }
     }
 
-    public void AmmoButton()
-    {
-        playerController.maxAmmo += 10;
-
-        gameManager.addDamageCalled = false;
-        gameManager.amountOfUpgrades--;
-
-        sfxManager.sfxInstance.AudioSource.PlayOneShot(sfxManager.sfxInstance.clickSound);
-
-        if (gameManager.amountOfUpgrades == 0)
-        {
-            Invoke("StartEnemySpawners", 0);
-            gameManager.startEnemySpawners = true;
-            gameManager.shootingEnabled = true;
-        }
-    }
-
-    public void DamageButton()
-    {
-        playerController.minDamage *= 1.15f;
-        playerController.maxDamage *= 1.15f;
-
-        gameManager.addDamageCalled = false;
-        gameManager.amountOfUpgrades--;
-
-        sfxManager.sfxInstance.AudioSource.PlayOneShot(sfxManager.sfxInstance.clickSound);
-
-        if (gameManager.amountOfUpgrades == 0)
-        {
-            Invoke("StartEnemySpawners", 0);
-            gameManager.startEnemySpawners = true;
-            gameManager.shootingEnabled = true;
-        }
-    }
-
     public void StartEnemySpawners()
     {
         if (gameManager.startEnemySpawners)

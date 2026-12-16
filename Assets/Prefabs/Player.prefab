@@ -45,6 +45,7 @@ GameObject:
   - component: {fileID: 4007109855415010172}
   - component: {fileID: 3775700412923527271}
   - component: {fileID: 3775700412923527270}
+  - component: {fileID: 3438992648436376051}
   m_Layer: 0
   m_Name: Player
   m_TagString: Player
@@ -207,3 +208,23 @@ BoxCollider2D:
   serializedVersion: 2
   m_Size: {x: 2, y: 2}
   m_EdgeRadius: 0
+--- !u!114 &3438992648436376051
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3775700412923527267}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f25554f2111a6ef44989cbc3f43bb1a3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  currentSpell: {fileID: 0}
+  allSpells:
+  - {fileID: 5982873330537881078, guid: 425c077640bf9c542a33eb4b87889970, type: 3}
+  - {fileID: -3875661373243523152, guid: c565d8e56c988a54ba344d9b33e4db7a, type: 3}
+  - {fileID: 2570975373005200625, guid: c71b0ee35e5686344837c0b2b37ecd19, type: 3}
+  maxMana: 100
+  manaRecovery: 30
+  currentMana: 0

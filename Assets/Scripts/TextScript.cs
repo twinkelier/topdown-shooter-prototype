@@ -15,7 +15,7 @@ public class TextScript : MonoBehaviour
     void Update()
     {
         textXp.text = "level " + gameManager.currentLevel;
-        textAmmo.text = player.currentAmmo + " / " + player.maxAmmo;
+        //textAmmo.text = player.currentAmmo + " / " + player.maxAmmo;
         textHealth.text = playerHealth.CurrentHealth + " hp";
     }
 }

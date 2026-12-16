@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6d492fe3900dfb43b55cb75beb8d440, type: 3}
+  m_Name: Fireball
+  m_EditorClassIdentifier: 
+  <Damage>k__BackingField: 250
+  <Speed>k__BackingField: 2
+  <ManaDrain>k__BackingField: 50
+  <CastDelay>k__BackingField: 3
+  <LifeTime>k__BackingField: 5
+  <Radius>k__BackingField: 2
+  <LifeTimeTrigger>k__BackingField:
+    m_PersistentCalls:
+      m_Calls: []
