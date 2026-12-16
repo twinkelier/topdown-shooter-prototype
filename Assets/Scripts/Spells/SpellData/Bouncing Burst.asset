@@ -12,10 +12,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: e6d492fe3900dfb43b55cb75beb8d440, type: 3}
   m_Name: Bouncing Burst
   m_EditorClassIdentifier: 
-  <Damage>k__BackingField: 100
-  <Speed>k__BackingField: 10
-  <ManaDrain>k__BackingField: 20
-  <CastDelay>k__BackingField: 1.5
+  <Damage>k__BackingField: 20
+  <Speed>k__BackingField: 20
+  <ManaDrain>k__BackingField: 5
+  <CastDelay>k__BackingField: 0.25
   <LifeTime>k__BackingField: 5
   <Radius>k__BackingField: 0
   <LifeTimeTrigger>k__BackingField:

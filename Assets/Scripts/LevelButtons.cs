@@ -1,9 +1,11 @@
+using Spells;
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
 public class LevelButtons : MonoBehaviour
 {
+    [SerializeField] private Spells.SpellController spellController;
     [SerializeField] private PlayerController playerController;
     [SerializeField] private PlayerHealth playerHealth;
     [SerializeField] private GameManager gameManager;
@@ -15,6 +17,22 @@ public class LevelButtons : MonoBehaviour
         playerHealth.AddMaxHealth(100);
 
         gameManager.addDamageCalled = false;
+        gameManager.amountOfUpgrades--;
+
+        sfxManager.sfxInstance.AudioSource.PlayOneShot(sfxManager.sfxInstance.clickSound);
+
+        if (gameManager.amountOfUpgrades == 0)
+        {
+            Invoke("StartEnemySpawners", 0);
+            gameManager.startEnemySpawners = true;
+            gameManager.shootingEnabled = true;
+        }
+    }
+
+    public void AddSpell(string name)
+    {
+        spellController.AllSpells.Add(Helper.SpellLoader.GetProjectile(name));
+
         gameManager.amountOfUpgrades--;
 
         sfxManager.sfxInstance.AudioSource.PlayOneShot(sfxManager.sfxInstance.clickSound);

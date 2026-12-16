@@ -16,7 +16,7 @@ namespace Spells.Projectiles
 
         public override void OnImpact(Collider2D obj)
         {
-            if (obj.TryGetComponent(out IHealth _health))
+            if (obj.TryGetComponent(out IHealth _health)) // deals damage to object
             {
                 _health.TakeDamage(this.damage);
                 print("boom u dealt damage baby");

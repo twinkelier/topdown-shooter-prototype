@@ -7,7 +7,7 @@ namespace Spells.Projectiles
     {
         private void OnTriggerEnter2D(Collider2D collision)
         {
-            if (collision.CompareTag("Enemy"))
+            if (collision.CompareTag("Enemy") || collision.CompareTag("Walls"))
             {
                 OnImpact(collision);
             }
@@ -15,10 +15,7 @@ namespace Spells.Projectiles
 
         public override void OnImpact(Collider2D obj)
         {
-            if (obj.GetComponent<IHealth>() != null)
-            {
-                FizzleOut();
-            }
+            FizzleOut();
         }
 
         protected override void FizzleOut()

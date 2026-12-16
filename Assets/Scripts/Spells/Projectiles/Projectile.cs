@@ -16,6 +16,11 @@ namespace Spells.Projectiles
 
         protected Rigidbody2D rb;
 
+        /// <summary>
+        /// Casts spell and returns mana after drainage
+        /// </summary>
+        /// <param name="mana"></param>
+        /// <returns></returns>
         public virtual float Cast(float mana)
         {
             rb = GetComponent<Rigidbody2D>();
@@ -25,6 +30,10 @@ namespace Spells.Projectiles
             return mana - manaDrain;
         }
 
+        /// <summary>
+        /// Anything that happens on impact 
+        /// </summary>
+        /// <param name="obj"></param>
         public abstract void OnImpact(Collider2D obj);
 
         private IEnumerator UpdateLifeTime()
@@ -33,6 +42,7 @@ namespace Spells.Projectiles
             FizzleOut();
         }
 
+        // gets called after lifetime is over.
         protected abstract void FizzleOut();
     }
 }

@@ -4,7 +4,7 @@ namespace Spells.Projectiles
 {
     public class BouncingBurst : Projectile
     {
-        [SerializeField] private float decreaseBounciness = 1.25f;
+        [SerializeField, Tooltip("Decreases the velocity each bounce")] private float decreaseBounciness = 1.25f;
 
         private void OnTriggerEnter2D(Collider2D collision)
         {

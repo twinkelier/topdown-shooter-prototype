@@ -13,7 +13,7 @@ MonoBehaviour:
   m_Name: Fireball
   m_EditorClassIdentifier: 
   <Damage>k__BackingField: 250
-  <Speed>k__BackingField: 2
+  <Speed>k__BackingField: 5
   <ManaDrain>k__BackingField: 50
   <CastDelay>k__BackingField: 3
   <LifeTime>k__BackingField: 5

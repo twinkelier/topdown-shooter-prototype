@@ -6,14 +6,14 @@ namespace Spells
 {
     public class SpellController : MonoBehaviour
     {
-        [SerializeField] private List<Projectiles.Projectile> allSpells;
+        public List<Projectiles.Projectile> AllSpells;
         private int currentSpellIndex = 0;
         private float nextCastTime = 0f;
         [Header("Mana")]
-        [SerializeField] private ProgressBar manaBar;
+        [SerializeField] private ProgressBar manaBar; // put this inside a class that manages the ui elements.
         [SerializeField] private int maxMana;
         [SerializeField] private int manaRecovery;
-        [field: SerializeField] private float currentMana;
+        private float currentMana; // backing field for CurrentMana property.
         public float CurrentMana
         {
             get => currentMana;
@@ -24,10 +24,15 @@ namespace Spells
             }
         }
 
-        private void Awake()
+        private void OnEnable()
         {
             CurrentMana = maxMana;
             Helper.Actions.OnManaChanged += manaBar.SetSize;
+        }
+
+        private void OnDisable()
+        {
+            Helper.Actions.OnManaChanged -= manaBar.SetSize;
         }
 
         private void Update()
@@ -47,11 +52,11 @@ namespace Spells
 
         private void CastSpells()
         {
-            if (currentSpellIndex < allSpells.Count)
+            if (currentSpellIndex < AllSpells.Count)
             {
                 if (Time.time > nextCastTime)
                 {
-                    var _spell = allSpells[currentSpellIndex];
+                    var _spell = AllSpells[currentSpellIndex];
                     currentSpellIndex++;
                     if (_spell.SpellData.ManaDrain > CurrentMana) return; // not enough mana to cast spell.
 
@@ -70,9 +75,9 @@ namespace Spells
         private void OnGUI()
         {
             // editor only showing current mana in screen.
-            GUI.skin.label.fontSize = 72;
+            GUI.skin.label.fontSize = 48;
             GUI.color = Color.blue;
-            GUILayout.Label(CurrentMana.ToString());
+            GUILayout.Label(((int)CurrentMana).ToString());
         }
 #endif
 
